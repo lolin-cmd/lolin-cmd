@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Lolin Chakma — Cybersecurity learner from Bangladesh">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset=".55" stop-color="#0a1f2e"/>
+      <stop offset="1" stop-color="#06281d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff9c"/>
+      <stop offset=".55" stop-color="#00d4ff"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00d4ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#00ff9c" stop-opacity=".05"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="357" rx="27" fill="none" stroke="url(#accent)" stroke-opacity=".45" stroke-width="3"/>
+
+  <!-- stars -->
+  <g fill="#c8fff0">
+    <circle cx="90" cy="52" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="230" cy="34" r="1.6"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="1010" cy="48" r="2"><animate attributeName="opacity" values=".3;1;.3" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="96" r="1.6"><animate attributeName="opacity" values="1;.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="880" cy="30" r="1.4"/>
+    <circle cx="420" cy="44" r="1.4"/>
+  </g>
+
+  <!-- Kaptai hills + lake -->
+  <path d="M0 300 L150 205 L300 272 L455 178 L620 268 L790 190 L955 272 L1085 215 L1200 262 L1200 360 L0 360 Z" fill="#0b3527" opacity=".92"/>
+  <path d="M0 326 L190 258 L370 310 L560 244 L760 312 L945 252 L1200 318 L1200 360 L0 360 Z" fill="url(#lake)"/>
+  <g stroke="#00ff9c" stroke-opacity=".5" stroke-width="2" stroke-linecap="round">
+    <path d="M120 334 h90"><animate attributeName="opacity" values=".15;.8;.15" dur="3s" repeatCount="indefinite"/></path>
+    <path d="M520 342 h130"><animate attributeName="opacity" values=".8;.15;.8" dur="3.6s" repeatCount="indefinite"/></path>
+    <path d="M930 334 h110"><animate attributeName="opacity" values=".2;.85;.2" dur="2.8s" repeatCount="indefinite"/></path>
+  </g>
+
+  <!-- terminal dots -->
+  <circle cx="52" cy="48" r="9" fill="#ff5f57"/>
+  <circle cx="84" cy="48" r="9" fill="#febc2e"/>
+  <circle cx="116" cy="48" r="9" fill="#28c840"/>
+  <text x="142" y="56" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19" fill="#8be9c9">lolin@bangladesh: ~/cybersecurity-journey</text>
+
+  <text x="60" y="138" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="25" fill="#00ff9c">$ whoami</text>
+  <text x="58" y="205" font-family="Verdana, Geneva, sans-serif" font-size="72" font-weight="800" letter-spacing="1" fill="#ffffff" filter="url(#glow)">LOLIN CHAKMA</text>
+  <rect x="62" y="224" width="520" height="6" rx="3" fill="url(#accent)"/>
+  <text x="62" y="268" font-family="Verdana, Geneva, sans-serif" font-size="27" fill="#d7fff2">Diploma CST Student  •  Cybersecurity Learner</text>
+  <text x="62" y="304" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#9fd8ff">Python · Linux · Networking · Web · AI</text>
+
+  <!-- shield -->
+  <g transform="translate(965 105)" filter="url(#glow)">
+    <path d="M75 0 L140 24 V82 C140 132 112 164 75 182 C38 164 10 132 10 82 V24 Z" fill="#071a2a" stroke="url(#accent)" stroke-width="5"/>
+    <path d="M48 88 l20 20 l38 -44" fill="none" stroke="#00ff9c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="75" cy="88" r="58" fill="none" stroke="#00d4ff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="7 9">
+      <animateTransform attributeName="transform" type="rotate" from="0 75 88" to="360 75 88" dur="18s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
